@@ -1,4 +1,6 @@
-## `tna-build`
+## All images
+
+### `tna-build`
 
 1. Checks for the presence of `pyproject.toml` and `poetry.lock` files
 1. If `$NPM_BUILD_COMMAND` is defined, run `tna-node "$NPM_BUILD_COMMAND"` (See [tna-node](#tna-node))
@@ -7,14 +9,14 @@
     - `tna-python-dev` image also installs `tool.poetry.group.dev.dependencies`
 1. In `tna-python-django`, collect all static assets if `django.contrib.staticfiles` is used
 
-## `tna-node [command]`
+### `tna-node [command]`
 
 1. Checks for the presence of `package.json`, `package-lock.json` and `.nvmrc` files
 1. Sets the Node version to that defined in `.nvmrc`
 1. Installs Node dependencies from `package.json`
 1. Runs the passed `[command]` as `npm run [command]` (e.g. `build` from in `package.json`)
 
-## `tna-run [-a] [application]`
+### `tna-run [-a] [application]`
 
 1. In `tna-python-django`, run all database migrations
 1. If `$ENVIRONMENT` is set to `develop` and `$NPM_DEVELOP_COMMAND` has been defined then run `tna-node "$NPM_DEVELOP_COMMAND"` (See [tna-node](#tna-node))
