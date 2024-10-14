@@ -1,5 +1,3 @@
-# Example Dockerfiles using the base images
-
 ## Simple example Dockerfile
 
 ```Dockerfile
