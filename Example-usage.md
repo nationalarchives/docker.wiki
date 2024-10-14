@@ -28,8 +28,9 @@ ARG IMAGE_TAG=latest
 
 FROM "$IMAGE":"$IMAGE_TAG"
 
-# Using the Docker build scripts, you can accept a BUILD_VERSION and pass it in as an envrironment variable which will allow you to output the build version in the code
-# https://github.com/nationalarchives/ds-docker-actions/blob/main/.github/actions/docker-build/action.yml#L34
+# Using the Docker build scripts, you can accept a BUILD_VERSION and pass it in
+# as an envrironment variable which will allow you to output the build version
+# in the code# https://github.com/nationalarchives/ds-docker-actions/blob/main/.github/actions/docker-build/action.yml#L34
 ARG BUILD_VERSION
 ENV BUILD_VERSION="$BUILD_VERSION"
 
