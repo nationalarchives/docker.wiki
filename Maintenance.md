@@ -30,7 +30,7 @@ When a new version is released:
 1. Change its version in the required place.
 1. Update the `CHANGELOG.md` by adding the updated resource in "Changed", "Removed", "Fixed" or "Security"
 1. The [build workflow](https://github.com/nationalarchives/docker/actions/workflows/build.yml) will be run for the image version called `preview` and the image added to the [container repository](https://github.com/orgs/nationalarchives/packages?repo_name=docker)
-1. If ready, [release a new version](#release-a-new-verison)
+1. If ready, [release a new version](#release-a-new-version)
 
 ## Release a new version
 
