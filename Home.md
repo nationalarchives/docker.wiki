@@ -13,11 +13,17 @@ The National Archives base Docker images are designed to serve as a starting poi
 
 ## Images
 
-There are three main flavours of image:
+There are three main flavours of image, each created for a separate purpose:
 
-- `tna-python`
-- `tna-python-django`
-- `tna-python-dev`
+- `tna-python` - For generic Python applications and those using Flask or FastAPI
+- `tna-python-django` - For Django applications
+- `tna-python-dev` - As a development assistant image to help with code formatting and linting
+
+### Root images
+
+There is also `tna-python-root` and `tna-python-django-root` which mirror their non-root counterparts but run as `root`.
+
+**⚠️ These images should not be used in production. ⚠️**
 
 ## Versions
 
