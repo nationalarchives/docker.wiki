@@ -1,5 +1,3 @@
-# Build Docker images in GitHub Actions
-
 Use the [Docker build scripts](https://github.com/nationalarchives/ds-docker-actions) in your GitHub Actions to build images.
 
 This script:
@@ -9,7 +7,7 @@ This script:
 - optionally tags the image with `latest`
 - pushes the image to the container repository of the current project
 
-### Computed version numbers
+## Computed version numbers
 
 The [`get-version-tag` GitHub Action](https://github.com/nationalarchives/ds-docker-actions/tree/main/.github/actions/get-version-tag/action.yml) will provide you with a version tag to use for your images:
 
