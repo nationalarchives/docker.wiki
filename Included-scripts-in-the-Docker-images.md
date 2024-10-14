@@ -25,5 +25,5 @@
     1. If Django is installed, run the Django development server
     1. Else if Flask is installed, run the Flask development server
     1. Else if FastAPI is installed, run uvicorn with reloading
-    1. Else run the applciation through gunicorn with reloading using the async worker if the `-a` flag is passed
+    1. Else run the application through gunicorn with reloading using the async worker if the `-a` flag is passed
 1. Else for any other environment, start `gunicorn` with values appropriate to the environment taking into account any overrides
