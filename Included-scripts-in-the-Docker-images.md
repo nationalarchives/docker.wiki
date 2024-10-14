@@ -1,5 +1,3 @@
-# Scripts included in the Docker images
-
 ## `tna-build`
 
 1. Checks for the presence of `pyproject.toml` and `poetry.lock` files
