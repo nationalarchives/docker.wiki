@@ -1,5 +1,3 @@
-# National Archives Base Docker Images
-
 The National Archives base Docker images are designed to serve as a starting point for all containerised applications in The National Archives.
 
 There are three main flavours of image:
