@@ -21,12 +21,20 @@ A specific version of each tool is declared in code. Upgrading is therefore a co
 | uvicorn        | https://github.com/nationalarchives/docker/blob/main/docker/tna-python/bin/tna-build#L23 | https://github.com/encode/uvicorn/releases        |
 | uvicorn-worker | https://github.com/nationalarchives/docker/blob/main/docker/tna-python/bin/tna-build#L24 | https://github.com/Kludex/uvicorn-worker/releases |
 
-## Watch for updates
+## Keeping everything up-to-date
 
 Subscribe to new releases for all the tools.
 
 When a new version is released:
 
 1. Change its version in the required place.
-1. Update the `CHANGELOG.md`
-1. If ready, [release a new version](https://github.com/nationalarchives/docker/releases/new)
+1. Update the `CHANGELOG.md` by adding the updated resource in "Changed", "Removed", "Fixed" or "Security"
+1. The [build workflow](https://github.com/nationalarchives/docker/actions/workflows/build.yml) will be run for the image version called `preview` and the image added to the [container repository](https://github.com/orgs/nationalarchives/packages?repo_name=docker)
+1. If ready, [release a new version](#release-a-new-verison)
+
+## Release a new version
+
+1. Update the `CHANGELOG.md` and specify a version that adheres to [semver](https://semver.org/)
+1. Push all changes to `main`
+1. [Create a new release](https://github.com/nationalarchives/docker/releases/new) with the version number, ensuring there is a leading `v`
+1. The [build workflow](https://github.com/nationalarchives/docker/actions/workflows/build.yml) will be run and the image added to the [container repository](https://github.com/orgs/nationalarchives/packages?repo_name=docker)
