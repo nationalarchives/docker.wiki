@@ -1,12 +1,4 @@
-The National Archives base Docker images are designed to serve as a starting point for all containerised applications in The National Archives.
-
-There are three main flavours of image:
-
-- `tna-python`
-- `tna-python-django`
-- `tna-python-dev`
-
-These base images:
+The National Archives base Docker images are designed to serve as a starting point for all containerised applications in The National Archives. These base images:
 
 - extend the official Python images
 - include common tools used within TNA (Poetry, nvm, Gunicorn, Uvicorn)
@@ -18,3 +10,20 @@ These base images:
 - can build any NodeJS assets as part of their build process
 - are linted with [hadolint](https://github.com/hadolint/hadolint) and [shellcheck](https://www.shellcheck.net/)
 - can start up development NodeJS scripts to build assets in the background
+
+## Images
+
+There are three main flavours of image:
+
+- `tna-python`
+- `tna-python-django`
+- `tna-python-dev`
+
+## Versions
+
+| Version     | Purpose                                                                                  |
+| ----------- | ---------------------------------------------------------------------------------------- |
+| `vX.Y.Z`    | [Semantically versioned](https://semver.org/) stable releases                            |
+| `latest`    | The latest stable release                                                                |
+| `preview`   | The most recent build of the `main` branch which could include new and unstable features |
+| `feature-x` | An image based off a `feature/x` branch                                                  |
