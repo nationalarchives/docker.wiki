@@ -8,9 +8,11 @@
 
 ## `tna-python-django` image
 
-| Command            | Description                                                                                  |
-| ------------------ | -------------------------------------------------------------------------------------------- |
-| `manage [command]` | https://github.com/nationalarchives/docker/tree/main/docker/tna-python-django#manage-command |
+| Command                      | Description                                                                                  |
+| ---------------------------- | -------------------------------------------------------------------------------------------- |
+| `manage [command]`           | https://github.com/nationalarchives/docker/tree/main/docker/tna-python-django#manage-command |
+| `tna-build`                  | https://github.com/nationalarchives/docker/tree/main/docker/tna-python-django#tna-build      |
+| `tna-run [-a] [application]` | https://github.com/nationalarchives/docker/tree/main/docker/tna-python-django#tna-run        |
 
 ## `tna-python-dev` image
 
