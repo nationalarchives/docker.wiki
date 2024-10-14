@@ -1,5 +1,3 @@
-# Maintenance
-
 ## Operating system dependencies
 
 | Dependency                        | Location                                                                               | URL                                                     |
