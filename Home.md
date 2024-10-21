@@ -30,6 +30,6 @@ There is also `tna-python-root` and `tna-python-django-root` which mirror their 
 | Version     | Purpose                                                                                  |
 | ----------- | ---------------------------------------------------------------------------------------- |
 | `vX.Y.Z`    | [Semantically versioned](https://semver.org/) stable releases                            |
-| `latest`    | The latest stable release                                                                |
+| `latest`    | The [latest release](https://github.com/nationalarchives/docker/releases)                |
 | `preview`   | The most recent build of the `main` branch which could include new and unstable features |
 | `feature-x` | An image based off a `feature/x` branch                                                  |
