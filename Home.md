@@ -27,9 +27,9 @@ There is also `tna-python-root` and `tna-python-django-root` which mirror their 
 
 ## Versions
 
-| Version     | Purpose                                                                                  |
-| ----------- | ---------------------------------------------------------------------------------------- |
-| `vX.Y.Z`    | [Semantically versioned](https://semver.org/) stable releases                            |
-| `latest`    | The [latest release](https://github.com/nationalarchives/docker/releases)                |
-| `preview`   | The most recent build of the `main` branch which could include new and unstable features |
-| `feature-x` | An image based off a `feature/x` branch                                                  |
+| Version     | Purpose                                                                                                                                                               |
+| ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `vX.Y.Z`    | [Semantically versioned](https://semver.org/) stable releases                                                                                                         |
+| `latest`    | The [latest release](https://github.com/nationalarchives/docker/releases)                                                                                             |
+| `preview`   | The most recent build of the `main` branch which contains [new and unreleased features](https://github.com/nationalarchives/docker/blob/main/CHANGELOG.md#unreleased) |
+| `feature-x` | An image based off a `feature/x` branch                                                                                                                               |
