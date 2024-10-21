@@ -23,7 +23,7 @@ There are three main flavours of image, each created for a separate purpose:
 
 There is also `tna-python-root` and `tna-python-django-root` which mirror their non-root counterparts but run as `root`.
 
-**⚠️ These images should not be used in production. ⚠️**
+**⚠️ These root-level images should not be used in production. ⚠️**
 
 ## Versions
 
