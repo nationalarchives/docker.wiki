@@ -32,6 +32,17 @@ When a new version is released:
 1. The [build workflow](https://github.com/nationalarchives/docker/actions/workflows/build.yml) will be run for the image version called `preview` and the image added to the [container repository](https://github.com/orgs/nationalarchives/packages?repo_name=docker)
 1. If ready, [release a new version](#release-a-new-version)
 
+### Operating system packages
+
+If a CVE is raised for a package (see [code scanning results](https://github.com/nationalarchives/docker/security/code-scanning?query=is%3Aopen)), check what the latest version of the package is with:
+
+```sh
+# Check for the latest version of libcurl4 available in python:3.13-slim-bookworm
+docker run python:3.13-slim-bookworm /bin/bash -c "apt-get update; apt list -a libcurl4"
+```
+
+Use the most up-to-date and stable version in the relevant place in the Dockerfile.
+
 ## Release a new version
 
 1. Update the `CHANGELOG.md` and specify a version that adheres to [semver](https://semver.org/)
