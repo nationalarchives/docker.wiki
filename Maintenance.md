@@ -41,7 +41,15 @@ If a CVE is raised for a package (see [code scanning results](https://github.com
 docker run python:3.13-slim-bookworm /bin/bash -c "apt-get update; apt list -a libcurl4"
 ```
 
-Use the most up-to-date and stable version in the relevant place in the Dockerfile.
+An example of the output is:
+
+```
+Listing...
+libcurl4/stable 7.88.1-10+deb12u7 arm64
+libcurl4/stable-security 7.88.1-10+deb12u5 arm64
+```
+
+Use the most up-to-date and stable version in the relevant place in the Dockerfile. In this case, `7.88.1-10+deb12u7`.
 
 ## Release a new version
 
