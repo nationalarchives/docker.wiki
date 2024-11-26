@@ -35,3 +35,12 @@ There is also `tna-python-root` and `tna-python-django-root` which mirror their 
 | `latest`    | The [latest release](https://github.com/nationalarchives/docker/releases)                                                                                             |
 | `preview`   | The most recent build of the `main` branch which contains [new and unreleased features](https://github.com/nationalarchives/docker/blob/main/CHANGELOG.md#unreleased) |
 | `feature-x` | An image based off a `feature/x` branch                                                                                                                               |
+
+```mermaid
+graph TD;
+    feature --> preview;
+    preview --> latest;
+    preview --> x.y.z;
+    preview --> x.y;
+    preview --> x;
+```
