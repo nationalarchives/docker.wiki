@@ -9,15 +9,18 @@ COPY --chown=app . .
 # Install dependencies
 RUN tna-build
 
+# Clean up build dependencies
+RUN tna-clean
+
 # Run the application
-CMD ["tna-run", "my_application:app"]
+CMD ["tna-wsgi", "main:app"]
 ```
 
 ## Advanced example Dockerfile
 
 ```Dockerfile
 # This allows you to pass a build argument to change the image to a root level
-# one such as tna-python-root
+# one such as tna-python-dev
 ARG IMAGE=ghcr.io/nationalarchives/tna-python
 
 # This allows you to pass a build argument to change the base image version,
@@ -27,7 +30,7 @@ ARG IMAGE_TAG=latest
 FROM "$IMAGE":"$IMAGE_TAG"
 
 # Using the Docker build scripts, you can accept a BUILD_VERSION and pass it in
-# as an envrironment variable which will allow you to output the build version
+# as an environment variable which will allow you to output the build version
 # in the code
 # https://github.com/nationalarchives/ds-docker-actions/blob/main/.github/actions/docker-build/action.yml#L34
 ARG BUILD_VERSION
@@ -42,9 +45,12 @@ COPY --chown=app . .
 # Install dependencies
 RUN tna-build
 
-# Delete source files and tests
-RUN rm -fR /app/src /app/test
+# Delete source files
+RUN rm -fR /app/src
+
+# Clean up build dependencies
+RUN tna-clean
 
 # Run the application
-CMD ["tna-run", "my_application:app"]
+CMD ["tna-wsgi", "main:app"]
 ```
