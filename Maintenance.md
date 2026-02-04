@@ -1,5 +1,3 @@
-## Operating system dependencies
-
 ## Keeping everything up-to-date
 
 > Subscribe to all the tools in order to be notified about new releases.
