@@ -13,22 +13,12 @@ When a new version is released:
 
 ### Operating system packages
 
-If a CVE is raised for a package (see [code scanning results](https://github.com/nationalarchives/docker/security/code-scanning?query=is%3Aopen)), check what the latest version of the package is with:
+If a CVE is raised for a package (see [code scanning results](https://github.com/nationalarchives/docker/security/code-scanning?query=is%3Aopen)), check what versions of the package are available with:
 
 ```sh
-# Check for the latest version of libcurl4 available in python:3.14-slim-trixie
+# Check for the versions of libcurl4 available in python:3.14-slim-trixie
 docker run python:3.14-slim-trixie /bin/bash -c "apt-get update; apt list -a libcurl4"
 ```
-
-An example of the output is:
-
-```
-Listing...
-libcurl4/stable 7.88.1-10+deb12u7 arm64
-libcurl4/stable-security 7.88.1-10+deb12u5 arm64
-```
-
-Use the most up-to-date and stable version in the relevant place in the Dockerfile. In this case, `7.88.1-10+deb12u7`.
 
 ## Release a new version
 
