@@ -15,7 +15,7 @@ If a CVE is raised for a package (see [code scanning results](https://github.com
 
 ```sh
 # Check for the versions of libcurl4 available in python:3.14-slim-trixie
-docker run python:3.14-slim-trixie /bin/bash -c "apt-get update; apt list -a libcurl4"
+docker run --rm python:3.14-slim-trixie /bin/bash -c "apt-get update; apt list -a libcurl4"
 ```
 
 ## Release a new version
