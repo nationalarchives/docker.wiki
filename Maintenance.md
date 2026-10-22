@@ -14,8 +14,8 @@ When a new version is released:
 If a CVE is raised for a package (see [code scanning results](https://github.com/nationalarchives/docker/security/code-scanning?query=is%3Aopen)), check what versions of the package are available with:
 
 ```sh
-# Check for the versions of libcurl4 available in python:3.14-slim-trixie
-docker run --rm python:3.14-slim-trixie /bin/bash -c "apt-get update; apt list -a libcurl4"
+# Check for the versions of curl available in python:3.15-slim-trixie
+docker run --rm python:3.15-slim-trixie /bin/bash -c "apt-get update; apt list -a curl"
 ```
 
 ## Release a new version
